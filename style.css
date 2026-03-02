@@ -1,0 +1,184 @@
+body{
+background:url("./img/fondo.jpg") no-repeat;
+background-position:center;
+background-size:cover;
+background-attachment:fixed;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:Arial;
+margin:0;
+}
+
+#cancha{
+width:700px;
+height:450px;
+background:#4caf50;
+border:5px solid white;
+position:relative;
+overflow:hidden;
+}
+
+/* PORTERIA */
+#arco{
+width:240px;
+height:90px;
+border:5px solid white;
+position:absolute;
+top:0;
+left:230px;
+}
+
+/* ARQUEROS */
+.arquero{
+width:70px;
+height:18px;
+background:blue;
+position:absolute;
+border-radius:10px;
+display:none;
+}
+
+#gk1{top:20px;background:purple} /* arquero del arco */
+
+#gk2{top:80px}
+#gk3{top:120px}
+#gk4{top:160px}
+#gk5{top:200px}
+#gk6{top:240px}
+#gk7{top:280px}
+
+/* BALON */
+#balon{
+width:40px;
+height:40px;
+background:white;
+border-radius:50%;
+border:3px solid black;
+position:absolute;
+bottom:20px;
+left:330px;
+}
+
+/* BARRA DE POTENCIA */
+#barra{
+width:200px;
+height:20px;
+border:2px solid white;
+position:absolute;
+bottom:10px;
+left:10px;
+}
+
+#potencia{
+height:100%;
+width:0%;
+background:red;
+}
+
+/* MARCADOR */
+#marcador{
+position:absolute;
+top:10px;
+left:10px;
+color:white;
+font-size:22px;
+}
+
+#nivel{
+position:absolute;
+top:40px;
+left:10px;
+color:white;
+font-size:18px;
+}
+
+#mensaje{
+position:absolute;
+bottom:40px;
+left:10px;
+color:white;
+font-size:20px;
+}
+
+/* CONTROLES MOBILE */
+#controlesMobile{
+display:none;
+justify-content:center;
+gap:12px;
+margin-top:12px;
+}
+
+#controlesMobile button{
+padding:15px 18px;
+font-size:18px;
+border:none;
+border-radius:10px;
+background:#27ae60;
+color:white;
+}
+
+#btnDisparo{
+background:#e74c3c;
+font-weight:bold;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+
+body{
+justify-content:flex-start;
+padding-top:10px;
+}
+
+/* cancha adaptable */
+#cancha{
+width:95vw;
+height:60vh;
+}
+
+/* ajustar arco */
+#arco{
+width:40%;
+left:30%;
+}
+
+/* ajustar balón */
+#balon{
+left:45%;
+width:35px;
+height:35px;
+}
+
+/* barra potencia */
+#barra{
+width:40%;
+}
+
+#marcador{
+font-size:18px;
+}
+
+#nivel{
+font-size:16px;
+}
+
+#mensaje{
+font-size:16px;
+}
+
+/* mostrar botones */
+#controlesMobile{
+display:flex;
+width:100%;
+}
+
+#controlesMobile button{
+flex:1;
+font-size:20px;
+padding:18px;
+}
+
+}
